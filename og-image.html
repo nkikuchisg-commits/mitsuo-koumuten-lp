@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Shippori+Mincho:wght@600;700&family=Outfit:wght@500;600&display=swap" rel="stylesheet">
+<style>
+  * { margin: 0; box-sizing: border-box; }
+  body { width: 1200px; height: 630px; overflow: hidden;
+    font-family: "Shippori Mincho", serif; color: #fff;
+    background: linear-gradient(135deg, #24231f 0%, #3a3833 55%, #33322e 100%);
+    position: relative; }
+  .wrap { position: absolute; inset: 0; padding: 74px 84px; display: flex; flex-direction: column; justify-content: space-between; }
+  .glow { position: absolute; inset: 0; background: radial-gradient(60% 120% at 92% 2%, rgba(184,68,46,.24) 0%, transparent 55%); }
+  .en { font-family: "Outfit", sans-serif; font-weight: 600; letter-spacing: .26em; text-transform: uppercase; color: #c1613f; font-size: 26px; position: relative; }
+  .name { font-weight: 700; font-size: 104px; letter-spacing: .04em; line-height: 1.1; margin: 10px 0 0; position: relative; }
+  .tag { font-weight: 600; font-size: 40px; letter-spacing: .04em; color: #ece7db; position: relative; }
+  .bar { width: 96px; height: 6px; border-radius: 6px; background: linear-gradient(90deg, #b8442e, #d8cdb2); margin: 22px 0 26px; position: relative; }
+  .foot { display: flex; justify-content: space-between; align-items: flex-end; position: relative; }
+  .foot .area { font-family: "Outfit", sans-serif; font-weight: 500; letter-spacing: .18em; color: #a49c8d; font-size: 24px; }
+  .foot .yrs { font-family: "Outfit", sans-serif; font-weight: 600; font-size: 30px; color: #fff; border: 1.5px solid rgba(184,68,46,.55); border-radius: 999px; padding: 10px 26px; }
+</style>
+</head>
+<body>
+  <div class="glow"></div>
+  <div class="wrap">
+    <div>
+      <div class="en">Kasukabe · Koumuten</div>
+      <div class="name">ミツオ工務店</div>
+    </div>
+    <div>
+      <div class="bar"></div>
+      <div class="tag">無垢材の本格木造・リフォーム・店舗工事 ― 5代目大工の技</div>
+    </div>
+    <div class="foot">
+      <div class="area">SAITAMA · KASUKABE</div>
+      <div class="yrs">5th Gen Carpenter</div>
+    </div>
+  </div>
+</body>
+</html>
